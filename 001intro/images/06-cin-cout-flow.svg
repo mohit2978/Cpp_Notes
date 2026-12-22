@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="17" fill="#1e1e1e">
+  <defs>
+    <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="900" height="300" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="22">Input / Output in C++</text>
+
+  <g filter="url(#rough)" stroke="#1e1e1e" stroke-width="2">
+    <rect x="40" y="110" width="170" height="90" rx="10" fill="#d0bfff"/>
+    <rect x="365" y="100" width="170" height="110" rx="10" fill="#ffec99"/>
+    <rect x="690" y="110" width="170" height="90" rx="10" fill="#a5d8ff"/>
+    <path d="M212,155 L362,155" fill="none" stroke="#1971c2" stroke-width="2.5" marker-end="url(#arr)"/>
+    <path d="M537,155 L687,155" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr)"/>
+  </g>
+
+  <text x="125" y="150" text-anchor="middle" font-size="20">⌨ Keyboard</text>
+  <text x="125" y="176" text-anchor="middle" font-size="14">(KB)</text>
+  <text x="450" y="160" text-anchor="middle" font-size="20">Program</text>
+  <text x="775" y="150" text-anchor="middle" font-size="20">🖥 Monitor</text>
+  <text x="775" y="176" text-anchor="middle" font-size="14">(screen)</text>
+
+  <text x="287" y="140" text-anchor="middle" fill="#1971c2" font-family="Consolas, monospace" font-size="20">cin &gt;&gt;</text>
+  <text x="287" y="185" text-anchor="middle" fill="#1971c2" font-size="14">extraction operator</text>
+  <text x="612" y="140" text-anchor="middle" fill="#e8590c" font-family="Consolas, monospace" font-size="20">cout &lt;&lt;</text>
+  <text x="612" y="185" text-anchor="middle" fill="#e8590c" font-size="14">insertion operator</text>
+
+  <text x="450" y="255" text-anchor="middle" font-size="15">cin and cout are predefined OBJECTS (in namespace std)</text>
+  <text x="450" y="280" text-anchor="middle" font-size="15" fill="#495057">C uses predefined FUNCTIONS instead: scanf() / printf()</text>
+</svg>

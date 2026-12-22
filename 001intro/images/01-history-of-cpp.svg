@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" fill="#1e1e1e">
+  <defs>
+    <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="960" height="430" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" font-size="24">History of C++</text>
+
+  <g filter="url(#rough)" stroke="#1e1e1e" stroke-width="2">
+    <rect x="30" y="60" width="270" height="150" rx="12" fill="#a5d8ff"/>
+    <rect x="30" y="240" width="270" height="150" rx="12" fill="#ffc9c9"/>
+    <rect x="380" y="150" width="210" height="120" rx="12" fill="#ffec99"/>
+    <rect x="680" y="150" width="240" height="120" rx="12" fill="#b2f2bb"/>
+    <path d="M300,135 C340,140 350,180 378,195" fill="none" marker-end="url(#arr)"/>
+    <path d="M300,315 C340,310 350,260 378,240" fill="none" marker-end="url(#arr)"/>
+    <path d="M592,210 L676,210" fill="none" marker-end="url(#arr)"/>
+    <path d="M800,272 L800,318" fill="none" marker-end="url(#arr)"/>
+    <rect x="660" y="322" width="280" height="70" rx="10" fill="#e9ecef" stroke-dasharray="6 5"/>
+  </g>
+
+  <text x="165" y="90" text-anchor="middle" font-size="20">C language — 1972</text>
+  <text x="45" y="118">AT&amp;T · Dennis Ritchie</text>
+  <text x="45" y="142">built to develop UNIX OS</text>
+  <text x="45" y="166">✓ efficient  ✓ powerful  ✓ popular</text>
+  <text x="45" y="192" fill="#c92a2a">✗ no OOPs (no reuse, hard upkeep)</text>
+
+  <text x="165" y="270" text-anchor="middle" font-size="20">SIMULA 1 / SIMULA 67</text>
+  <text x="45" y="298">1st object oriented PL</text>
+  <text x="45" y="322">✓ OO concepts</text>
+  <text x="45" y="346" fill="#c92a2a">✗ not efficient  ✗ not popular</text>
+  <text x="45" y="370" fill="#c92a2a">✗ not powerful</text>
+
+  <text x="340" y="228" text-anchor="middle" font-size="26">+</text>
+  <text x="485" y="185" text-anchor="middle" font-size="20">C with Classes</text>
+  <text x="485" y="213" text-anchor="middle">C + OO features</text>
+  <text x="485" y="240" text-anchor="middle">Bjarne Stroustrup</text>
+  <text x="485" y="260" text-anchor="middle" font-size="14">(AT&amp;T)</text>
+
+  <text x="634" y="200" text-anchor="middle" font-size="14">renamed</text>
+  <text x="800" y="190" text-anchor="middle" font-size="24">C++ — 1983</text>
+  <text x="800" y="220" text-anchor="middle" font-size="15">++ = increment operator</text>
+  <text x="800" y="244" text-anchor="middle" font-size="15">"C with modification"</text>
+
+  <text x="800" y="348" text-anchor="middle" font-size="15">Standards: 1998 · 2003 · 2011</text>
+  <text x="800" y="372" text-anchor="middle" font-size="15">2014 · 2017 · 2020 …</text>
+</svg>

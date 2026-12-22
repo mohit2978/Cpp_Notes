@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16"><defs><filter id="rough" filterUnits="userSpaceOnUse" x="-50" y="-50" width="2000" height="2000"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="125"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.8"/></marker></defs><rect width="980" height="470" fill="#ffffff"/><text xml:space="preserve" x="490" y="32" font-size="22" text-anchor="middle" fill="#1e1e1e">STL = Containers + Iterators + Algorithms</text>
+<rect x="20" y="60" width="225" height="50" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="132" y="91" font-size="15" text-anchor="middle" fill="#1e1e1e">Sequence (linear)</text>
+<text xml:space="preserve" x="34" y="145" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">array (fixed size)</text>
+<text xml:space="preserve" x="34" y="179" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">vector (dynamic array)</text>
+<text xml:space="preserve" x="34" y="213" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">list (doubly LL)</text>
+<text xml:space="preserve" x="34" y="247" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">forward_list (singly LL)</text>
+<text xml:space="preserve" x="34" y="281" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">deque (both ends)</text>
+<rect x="260" y="60" width="225" height="50" rx="10" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="372" y="91" font-size="15" text-anchor="middle" fill="#1e1e1e">Associative (tree)</text>
+<text xml:space="preserve" x="274" y="145" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">set (unique, sorted)</text>
+<text xml:space="preserve" x="274" y="179" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">multiset (dups)</text>
+<text xml:space="preserve" x="274" y="213" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">map (key → value)</text>
+<text xml:space="preserve" x="274" y="247" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">multimap (dup keys)</text>
+<text xml:space="preserve" x="274" y="281" font-size="14" text-anchor="start" fill="#495057">→ O(log n)</text>
+<rect x="500" y="60" width="225" height="50" rx="10" fill="#ffec99" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="612" y="91" font-size="15" text-anchor="middle" fill="#1e1e1e">Unordered (hash table)</text>
+<text xml:space="preserve" x="514" y="145" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">unordered_set</text>
+<text xml:space="preserve" x="514" y="179" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">unordered_multiset</text>
+<text xml:space="preserve" x="514" y="213" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">unordered_map</text>
+<text xml:space="preserve" x="514" y="247" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">unordered_multimap</text>
+<text xml:space="preserve" x="514" y="281" font-size="14" text-anchor="start" fill="#495057">→ O(1) average</text>
+<rect x="740" y="60" width="225" height="50" rx="10" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="852" y="91" font-size="15" text-anchor="middle" fill="#1e1e1e">Adaptors</text>
+<text xml:space="preserve" x="754" y="145" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">stack (LIFO)</text>
+<text xml:space="preserve" x="754" y="179" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">queue (FIFO)</text>
+<text xml:space="preserve" x="754" y="213" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">priority_queue</text>
+<text xml:space="preserve" x="754" y="247" font-size="14" text-anchor="start" fill="#495057">built on sequence</text>
+<text xml:space="preserve" x="754" y="281" font-size="14" text-anchor="start" fill="#495057">containers, no iterators</text>
+<text xml:space="preserve" x="490" y="340" font-size="14" text-anchor="middle" fill="#1971c2">STL ⊂ standard library (namespace std) · containers are classes whose objects use a data structure</text>
+<text xml:space="preserve" x="490" y="368" font-size="14" text-anchor="middle" fill="#495057">#include &lt;bits/stdc++.h&gt; pulls in all of it (handy in competitive programming)</text></svg>

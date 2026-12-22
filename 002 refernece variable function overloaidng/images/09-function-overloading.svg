@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 470" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16"><defs><filter id="rough" filterUnits="userSpaceOnUse" x="-50" y="-50" width="2000" height="2000"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="13"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.8"/></marker></defs><rect width="940" height="470" fill="#ffffff"/><text xml:space="preserve" x="470" y="34" font-size="22" text-anchor="middle" fill="#1e1e1e">Function overloading — same name, different argument list</text>
+<rect x="30" y="60" width="430" height="90" rx="10" fill="#ffec99" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="50" y="92" font-size="16" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">int FindMax(int a, int b)</text>
+<text xml:space="preserve" x="70" y="120" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">{ return a &gt; b ? a : b; }</text>
+<rect x="30" y="175" width="430" height="150" rx="10" fill="#ffec99" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="50" y="202" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">int FindMax(int a, int b, int c) {</text>
+<text xml:space="preserve" x="50" y="226" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">  int max = a;</text>
+<text xml:space="preserve" x="50" y="250" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">  if (b &gt; max) max = b;</text>
+<text xml:space="preserve" x="50" y="274" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">  if (c &gt; max) max = c;</text>
+<text xml:space="preserve" x="50" y="298" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">  return max; }</text>
+<rect x="560" y="120" width="350" height="140" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="580" y="148" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">int main() {</text>
+<text xml:space="preserve" x="580" y="172" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">  int x=10, y=20, z=30;</text>
+<text xml:space="preserve" x="580" y="196" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">  cout &lt;&lt; FindMax(x, y);</text>
+<text xml:space="preserve" x="580" y="220" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">  cout &lt;&lt; FindMax(x, y, z);</text>
+<text xml:space="preserve" x="580" y="244" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">}</text>
+<path d="M590,190 C540,160 520,110 464,105" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr)" filter="url(#rough)"/>
+<path d="M590,214 C540,240 520,250 464,250" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="495" y="95" font-size="14" text-anchor="start" fill="#e8590c">2 args</text>
+<text xml:space="preserve" x="495" y="275" font-size="14" text-anchor="start" fill="#c92a2a">3 args</text>
+<rect x="560" y="290" width="350" height="100" rx="10" fill="#fff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="735" y="318" font-size="15" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">return_type  f_name(argument_list)</text>
+<ellipse cx="796" cy="313" rx="104" ry="17" fill="none" stroke="#e8590c" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="796" y="352" font-size="15" text-anchor="middle" fill="#e8590c">↑ signature (must be unique)</text>
+<text xml:space="preserve" x="735" y="378" font-size="14" text-anchor="middle" fill="#c92a2a">return type is NOT part of it</text>
+<text xml:space="preserve" x="30" y="420" font-size="15" text-anchor="start" fill="#c92a2a">C: all function names must be unique → int f(){} + void f(int a){} = Error</text>
+<text xml:space="preserve" x="30" y="448" font-size="15" text-anchor="start" fill="#2f9e44">C++: same name allowed if no. of args OR type of args differ</text></svg>

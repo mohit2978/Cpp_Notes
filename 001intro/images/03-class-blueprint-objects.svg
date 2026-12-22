@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" fill="#1e1e1e">
+  <defs>
+    <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="900" height="380" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="22">Class = blueprint, Object = thing built from it</text>
+
+  <g filter="url(#rough)" stroke="#1e1e1e" stroke-width="2">
+    <path d="M250,70 C230,45 300,40 320,58 C345,35 420,40 430,60 C470,45 540,55 530,85 C565,100 550,150 515,150 C510,175 440,180 420,165 C390,185 320,180 310,160 C260,170 230,140 250,120 C215,110 220,75 250,70 Z" fill="#ffec99"/>
+    <path d="M340,170 L130,275" fill="none" marker-end="url(#arr)"/>
+    <path d="M370,178 L330,275" fill="none" marker-end="url(#arr)"/>
+    <path d="M420,175 L520,275" fill="none" marker-end="url(#arr)"/>
+    <path d="M480,165 L760,275" fill="none" marker-end="url(#arr)"/>
+    <rect x="60" y="280" width="140" height="60" rx="8" fill="#a5d8ff"/>
+    <rect x="260" y="280" width="140" height="60" rx="8" fill="#a5d8ff"/>
+    <rect x="450" y="280" width="140" height="60" rx="8" fill="#a5d8ff"/>
+    <rect x="690" y="280" width="140" height="60" rx="8" fill="#a5d8ff"/>
+  </g>
+
+  <text x="390" y="95" text-anchor="middle" font-size="20">Wacom xyz</text>
+  <text x="390" y="122" text-anchor="middle" font-size="15">design (CLASS)</text>
+  <text x="575" y="75" font-size="15">→ width, height, tech</text>
+  <text x="575" y="100" font-size="15">plan / design / blueprint</text>
+  <text x="150" y="220" font-size="14" fill="#495057" transform="rotate(-27 150 220)">based on this design</text>
+
+  <text x="130" y="316" text-anchor="middle" font-size="18">PT1</text>
+  <text x="330" y="316" text-anchor="middle" font-size="18">PT2</text>
+  <text x="520" y="316" text-anchor="middle" font-size="18">PT3</text>
+  <text x="640" y="316" text-anchor="middle" font-size="18">. . .</text>
+  <text x="760" y="316" text-anchor="middle" font-size="18">PTn</text>
+  <text x="450" y="368" text-anchor="middle" font-size="15" fill="#1971c2">each pen tablet = an OBJECT (instance) of the design</text>
+</svg>

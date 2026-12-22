@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16"><defs><filter id="rough" filterUnits="userSpaceOnUse" x="-50" y="-50" width="2000" height="2000"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="12"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.8"/></marker></defs><rect width="900" height="300" fill="#ffffff"/><text xml:space="preserve" x="450" y="34" font-size="22" text-anchor="middle" fill="#1e1e1e">Kinds of variables</text>
+<rect x="40" y="60" width="330" height="180" rx="10" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="205" y="92" font-size="20" text-anchor="middle" fill="#1e1e1e">C language</text>
+<text xml:space="preserve" x="70" y="135" font-size="16" text-anchor="start" fill="#1e1e1e">① simple variable    int x;</text>
+<text xml:space="preserve" x="70" y="170" font-size="16" text-anchor="start" fill="#1e1e1e">② pointer variable   int *p;</text>
+<rect x="470" y="60" width="390" height="180" rx="10" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="665" y="92" font-size="20" text-anchor="middle" fill="#1e1e1e">C++ (superset of C)</text>
+<text xml:space="preserve" x="500" y="135" font-size="16" text-anchor="start" fill="#1e1e1e">① simple variable      int x;</text>
+<text xml:space="preserve" x="500" y="170" font-size="16" text-anchor="start" fill="#1e1e1e">② pointer variable     int *p;</text>
+<text xml:space="preserve" x="500" y="205" font-size="16" text-anchor="start" fill="#1971c2">③ reference variable   int &amp;y = x;</text>
+<path d="M372,150 L466,150" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="450" y="275" font-size="15" text-anchor="middle" fill="#e8590c">C++ has another type of variable: the reference variable — very important concept!!</text></svg>

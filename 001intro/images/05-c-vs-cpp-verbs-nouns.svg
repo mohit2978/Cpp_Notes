@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="17" fill="#1e1e1e">
+  <defs>
+    <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+  </defs>
+  <rect width="900" height="330" fill="#ffffff"/>
+
+  <g filter="url(#rough)" stroke="#1e1e1e" stroke-width="2">
+    <rect x="30" y="60" width="390" height="210" rx="12" fill="#ffc9c9"/>
+    <rect x="480" y="60" width="390" height="210" rx="12" fill="#b2f2bb"/>
+  </g>
+
+  <text x="225" y="45" text-anchor="middle" font-size="21">C — procedure oriented</text>
+  <text x="675" y="45" text-anchor="middle" font-size="21">C++ — object oriented</text>
+
+  <text x="60" y="100" font-family="Consolas, monospace">playing()</text>
+  <text x="60" y="130" font-family="Consolas, monospace">sleeping()</text>
+  <text x="60" y="160" font-family="Consolas, monospace">running()</text>
+  <text x="60" y="190" font-family="Consolas, monospace">walking()</text>
+  <text x="60" y="220" font-family="Consolas, monospace">eating()</text>
+  <text x="240" y="140" font-size="15">only VERBS</text>
+  <text x="240" y="165" font-size="15">tells WHAT is done</text>
+  <text x="240" y="190" font-size="15" fill="#c92a2a">not WHO is doing it ??</text>
+
+  <text x="510" y="110" font-family="Consolas, monospace">Pankaj.teaching()</text>
+  <text x="510" y="145" font-family="Consolas, monospace">Ram.running()</text>
+  <text x="510" y="180" font-family="Consolas, monospace">Shyam.playing()</text>
+  <text x="510" y="225" font-size="15">NOUN (object) . VERB (method)</text>
+  <text x="510" y="250" font-size="15" fill="#2f9e44">tells WHO performs the action ✓</text>
+
+  <text x="450" y="310" text-anchor="middle" font-size="16" fill="#1971c2">For nouns (who is performing the action) we need classes → that we get in C++</text>
+</svg>

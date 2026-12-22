@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16" fill="#1e1e1e">
+  <defs>
+    <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="760" height="370" fill="#ffffff"/>
+  <text x="380" y="32" text-anchor="middle" font-size="22">C++ is a superset of C</text>
+
+  <g filter="url(#rough)" stroke="#1e1e1e" stroke-width="2">
+    <ellipse cx="220" cy="190" rx="190" ry="125" fill="#b2f2bb"/>
+    <ellipse cx="200" cy="205" rx="90" ry="58" fill="#a5d8ff"/>
+    <path d="M415,150 L470,130" fill="none" marker-end="url(#arr)"/>
+    <path d="M295,210 L470,245" fill="none" marker-end="url(#arr)"/>
+  </g>
+  <text x="220" y="105" text-anchor="middle" font-size="24">C++</text>
+  <text x="200" y="212" text-anchor="middle" font-size="24">C</text>
+
+  <text x="480" y="120" font-size="17">object oriented concepts</text>
+  <text x="480" y="145" font-size="14" fill="#495057">(classes, objects, inheritance …)</text>
+  <text x="480" y="240" font-size="17">everything C has</text>
+  <text x="480" y="265" font-size="14" fill="#495057">(procedure oriented)</text>
+  <text x="380" y="358" text-anchor="middle" font-size="17" fill="#2f9e44">So C++ = Object Oriented + Procedure Oriented</text>
+</svg>

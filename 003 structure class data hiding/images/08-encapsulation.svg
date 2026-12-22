@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16"><defs><filter id="rough" filterUnits="userSpaceOnUse" x="-50" y="-50" width="2000" height="2000"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="38"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.8"/></marker></defs><rect width="900" height="360" fill="#ffffff"/><text xml:space="preserve" x="450" y="34" font-size="22" text-anchor="middle" fill="#1e1e1e">Encapsulation — wrap properties + methods into one unit</text>
+<path d="M210,70 C120,70 90,140 110,210 C130,300 220,320 330,315 C470,320 640,325 720,300 C820,270 830,160 790,110 C750,60 640,58 520,62 C400,60 300,62 210,70 Z" fill="#ffec99" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<rect x="160" y="110" width="270" height="170" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="295" y="140" font-size="15" text-anchor="middle" fill="#1e1e1e">properties (member variables)</text>
+<text xml:space="preserve" x="190" y="180" font-size="16" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">int age;</text>
+<text xml:space="preserve" x="190" y="210" font-size="16" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">char name[20];</text>
+<text xml:space="preserve" x="190" y="240" font-size="16" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">float marks;</text>
+<rect x="470" y="110" width="270" height="170" rx="10" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="605" y="140" font-size="15" text-anchor="middle" fill="#1e1e1e">methods (member functions)</text>
+<text xml:space="preserve" x="500" y="185" font-size="16" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">input()</text>
+<text xml:space="preserve" x="500" y="217" font-size="16" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">printdetails()</text>
+<path d="M470,230 C440,240 440,250 432,250" fill="none" stroke="#e8590c" stroke-width="2.5" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="450" y="300" font-size="16" text-anchor="middle" fill="#495057">entity: student</text>
+<text xml:space="preserve" x="450" y="345" font-size="15" text-anchor="middle" fill="#1971c2">member functions can access member variables  ·  done with  struct  or  class</text></svg>
