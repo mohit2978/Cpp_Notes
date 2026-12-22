@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16"><defs><filter id="rough" filterUnits="userSpaceOnUse" x="-50" y="-50" width="2000" height="2000"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="408"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.8"/></marker></defs><rect width="980" height="470" fill="#ffffff"/><text xml:space="preserve" x="30" y="38" font-size="22" text-anchor="start" fill="#1e1e1e">Cases I – IV at a glance</text>
+<rect x="30" y="70" width="920" height="62" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="45" y="96" font-size="15" text-anchor="start" fill="#1971c2" font-family="Consolas, 'Courier New', monospace">I   objects b, d1, d2</text>
+<text xml:space="preserve" x="45" y="120" font-size="13" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">b.h b.f b.g → base   d1.h d1.f → der1, d1.g → base   d2.h → der1, d2.f/g/x → der2</text>
+<text xml:space="preserve" x="935" y="96" font-size="14" text-anchor="end" fill="#2f9e44">all early</text>
+<rect x="30" y="144" width="920" height="62" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="45" y="170" font-size="15" text-anchor="start" fill="#1971c2" font-family="Consolas, 'Courier New', monospace">II  base *b = &amp;d1</text>
+<text xml:space="preserve" x="45" y="194" font-size="13" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">h → base::h   f → der1::f   g → base::g</text>
+<text xml:space="preserve" x="935" y="170" font-size="14" text-anchor="end" fill="#2f9e44">h early, f/g late</text>
+<rect x="30" y="218" width="920" height="62" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="45" y="244" font-size="15" text-anchor="start" fill="#1971c2" font-family="Consolas, 'Courier New', monospace">II  base *b = &amp;d2</text>
+<text xml:space="preserve" x="45" y="268" font-size="13" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">h → base::h   f → der2::f   g → der2::g   x ✗</text>
+<text xml:space="preserve" x="935" y="244" font-size="14" text-anchor="end" fill="#c92a2a">x: compile error</text>
+<rect x="30" y="292" width="920" height="62" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="45" y="318" font-size="15" text-anchor="start" fill="#1971c2" font-family="Consolas, 'Courier New', monospace">III der1 *d = &amp;d2</text>
+<text xml:space="preserve" x="45" y="342" font-size="13" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">h → der1::h   f → der2::f   g → der2::g   x ✗</text>
+<text xml:space="preserve" x="935" y="318" font-size="14" text-anchor="end" fill="#c92a2a">x not in der1</text>
+<rect x="30" y="366" width="920" height="62" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="45" y="392" font-size="15" text-anchor="start" fill="#1971c2" font-family="Consolas, 'Courier New', monospace">IV  b = (base*)&amp;d1</text>
+<text xml:space="preserve" x="45" y="416" font-size="13" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">h → base::h   f → der1::f (slot 1)   g → undefined behaviour</text>
+<text xml:space="preserve" x="935" y="392" font-size="14" text-anchor="end" fill="#c92a2a">no inheritance!</text>
+<text xml:space="preserve" x="490" y="455" font-size="14" text-anchor="middle" fill="#495057">static_cast&lt;base*&gt;(&amp;d1) would give a compiler error when there is no inheritance — safer than ( base* )</text></svg>

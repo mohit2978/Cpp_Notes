@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16"><defs><filter id="rough" filterUnits="userSpaceOnUse" x="-50" y="-50" width="2000" height="2000"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="901"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.8"/></marker></defs><rect width="980" height="470" fill="#ffffff"/><text xml:space="preserve" x="30" y="38" font-size="22" text-anchor="start" fill="#1e1e1e">Same characters in different encodings (bytes in hex)</text>
+<rect x="30" y="60" width="920" height="40" rx="4" fill="#ffec99" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="42" y="86" font-size="15" text-anchor="start" fill="#1e1e1e" font-weight="bold">char</text>
+<text xml:space="preserve" x="122" y="86" font-size="15" text-anchor="start" fill="#1e1e1e" font-weight="bold">code point</text>
+<text xml:space="preserve" x="342" y="86" font-size="15" text-anchor="start" fill="#1e1e1e" font-weight="bold">UTF-8</text>
+<text xml:space="preserve" x="572" y="86" font-size="15" text-anchor="start" fill="#1e1e1e" font-weight="bold">UTF-16</text>
+<text xml:space="preserve" x="772" y="86" font-size="15" text-anchor="start" fill="#1e1e1e" font-weight="bold">UTF-32</text>
+<rect x="30" y="100" width="920" height="52" rx="2" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="42" y="133" font-size="18" text-anchor="start" fill="#1e1e1e">A</text>
+<text xml:space="preserve" x="122" y="133" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">U+0041 (65)</text>
+<text xml:space="preserve" x="342" y="133" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">41</text>
+<text xml:space="preserve" x="572" y="133" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">0041</text>
+<text xml:space="preserve" x="772" y="133" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">00000041</text>
+<rect x="30" y="152" width="920" height="52" rx="2" fill="#fff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="42" y="185" font-size="18" text-anchor="start" fill="#1e1e1e">£</text>
+<text xml:space="preserve" x="122" y="185" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">U+00A3 (163)</text>
+<text xml:space="preserve" x="342" y="185" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">C2 A3</text>
+<text xml:space="preserve" x="572" y="185" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">00A3</text>
+<text xml:space="preserve" x="772" y="185" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">000000A3</text>
+<rect x="30" y="204" width="920" height="52" rx="2" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="42" y="237" font-size="18" text-anchor="start" fill="#1e1e1e">愛</text>
+<text xml:space="preserve" x="122" y="237" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">U+611B (24859)</text>
+<text xml:space="preserve" x="342" y="237" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">E6 84 9B</text>
+<text xml:space="preserve" x="572" y="237" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">611B</text>
+<text xml:space="preserve" x="772" y="237" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">0000611B</text>
+<rect x="30" y="256" width="920" height="52" rx="2" fill="#fff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="42" y="289" font-size="18" text-anchor="start" fill="#1e1e1e">🍎</text>
+<text xml:space="preserve" x="122" y="289" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">U+1F34E (127822)</text>
+<text xml:space="preserve" x="342" y="289" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">F0 9F 8D 8E</text>
+<text xml:space="preserve" x="572" y="289" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">D83C DF4E</text>
+<text xml:space="preserve" x="772" y="289" font-size="15" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">0001F34E</text>
+<text xml:space="preserve" x="490" y="340" font-size="14" text-anchor="middle" fill="#1971c2">ASCII: 1 byte fixed  ·  UTF-8: 1–4 bytes  ·  UTF-16: 2 or 4 bytes (surrogate pair)  ·  UTF-32: 4 bytes fixed</text>
+<text xml:space="preserve" x="490" y="370" font-size="14" text-anchor="middle" fill="#495057">UTF-8 = ASCII for the first 128 characters, no byte-order issues → the web / Linux default</text>
+<text xml:space="preserve" x="490" y="400" font-size="14" text-anchor="middle" fill="#c92a2a">Encoding ≠ encryption: encoding is public (anyone can decode), encryption needs a secret key</text></svg>

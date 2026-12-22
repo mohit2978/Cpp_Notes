@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16"><defs><filter id="rough" filterUnits="userSpaceOnUse" x="-50" y="-50" width="2000" height="2000"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="803"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.8"/></marker></defs><rect width="980" height="470" fill="#ffffff"/><text xml:space="preserve" x="30" y="38" font-size="22" text-anchor="start" fill="#1e1e1e">Time complexity cheat-sheet</text>
+<rect x="30" y="60" width="920" height="40" rx="4" fill="#ffec99" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="40" y="86" font-size="15" text-anchor="start" fill="#1e1e1e" font-weight="bold">container</text>
+<text xml:space="preserve" x="240" y="86" font-size="15" text-anchor="start" fill="#1e1e1e" font-weight="bold">access</text>
+<text xml:space="preserve" x="390" y="86" font-size="15" text-anchor="start" fill="#1e1e1e" font-weight="bold">insert / delete</text>
+<text xml:space="preserve" x="650" y="86" font-size="15" text-anchor="start" fill="#1e1e1e" font-weight="bold">search</text>
+<text xml:space="preserve" x="790" y="86" font-size="15" text-anchor="start" fill="#1e1e1e" font-weight="bold">header</text>
+<rect x="30" y="100" width="920" height="46" rx="2" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="40" y="129" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">vector</text>
+<text xml:space="preserve" x="240" y="129" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">O(1)</text>
+<text xml:space="preserve" x="390" y="129" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">end O(1)* · middle O(n)</text>
+<text xml:space="preserve" x="650" y="129" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">O(n)</text>
+<text xml:space="preserve" x="790" y="129" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">&lt;vector&gt;</text>
+<rect x="30" y="146" width="920" height="46" rx="2" fill="#fff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="40" y="175" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">list</text>
+<text xml:space="preserve" x="240" y="175" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">O(n)</text>
+<text xml:space="preserve" x="390" y="175" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">ends O(1) · middle O(n)</text>
+<text xml:space="preserve" x="650" y="175" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">O(n)</text>
+<text xml:space="preserve" x="790" y="175" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">&lt;list&gt;</text>
+<rect x="30" y="192" width="920" height="46" rx="2" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="40" y="221" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">set / map</text>
+<text xml:space="preserve" x="240" y="221" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">—</text>
+<text xml:space="preserve" x="390" y="221" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">O(log n)</text>
+<text xml:space="preserve" x="650" y="221" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">O(log n)</text>
+<text xml:space="preserve" x="790" y="221" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">&lt;set&gt; &lt;map&gt;</text>
+<rect x="30" y="238" width="920" height="46" rx="2" fill="#fff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="40" y="267" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">unordered_set/map</text>
+<text xml:space="preserve" x="240" y="267" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">—</text>
+<text xml:space="preserve" x="390" y="267" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">avg O(1) · worst O(n)</text>
+<text xml:space="preserve" x="650" y="267" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">avg O(1)</text>
+<text xml:space="preserve" x="790" y="267" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">&lt;unordered_…&gt;</text>
+<rect x="30" y="284" width="920" height="46" rx="2" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="40" y="313" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">stack / queue</text>
+<text xml:space="preserve" x="240" y="313" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">top/front O(1)</text>
+<text xml:space="preserve" x="390" y="313" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">push / pop O(1)</text>
+<text xml:space="preserve" x="650" y="313" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">—</text>
+<text xml:space="preserve" x="790" y="313" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">&lt;stack&gt; &lt;queue&gt;</text>
+<rect x="30" y="330" width="920" height="46" rx="2" fill="#fff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/>
+<text xml:space="preserve" x="40" y="359" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">priority_queue</text>
+<text xml:space="preserve" x="240" y="359" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">top O(1)</text>
+<text xml:space="preserve" x="390" y="359" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">push / pop O(log n)</text>
+<text xml:space="preserve" x="650" y="359" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">—</text>
+<text xml:space="preserve" x="790" y="359" font-size="14" text-anchor="start" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">&lt;queue&gt;</text>
+<text xml:space="preserve" x="490" y="410" font-size="14" text-anchor="middle" fill="#495057">* amortized    ·    sort O(n log n) · binary_search / lower_bound / upper_bound O(log n) · min/max_element O(n)</text></svg>

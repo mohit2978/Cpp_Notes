@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Virgil, 'Segoe Print', 'Comic Sans MS', cursive" font-size="16"><defs><filter id="rough" filterUnits="userSpaceOnUse" x="-50" y="-50" width="2000" height="2000"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="306"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1e1e1e" stroke-width="1.8"/></marker></defs><rect width="960" height="600" fill="#ffffff"/><text xml:space="preserve" x="30" y="38" font-size="22" text-anchor="start" fill="#1e1e1e">Access mechanism — who can touch what?</text>
+<rect x="160" y="80" width="200" height="210" rx="10" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="260" y="70" font-size="16" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">class base</text>
+<rect x="185" y="100" width="150" height="46" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="260.0" y="129.0" font-size="15" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">private</text>
+<rect x="185" y="162" width="150" height="46" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="260.0" y="191.0" font-size="15" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">protected</text>
+<rect x="185" y="224" width="150" height="46" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="260.0" y="253.0" font-size="15" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">public</text>
+<rect x="160" y="335" width="200" height="210" rx="10" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="260" y="325" font-size="16" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">class der : public base</text>
+<rect x="185" y="355" width="150" height="46" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="260.0" y="384.0" font-size="15" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">private</text>
+<rect x="185" y="417" width="150" height="46" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="260.0" y="446.0" font-size="15" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">protected</text>
+<rect x="185" y="479" width="150" height="46" rx="10" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="260.0" y="508.0" font-size="15" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">public</text>
+<rect x="720" y="200" width="200" height="170" rx="10" fill="#dbe4ff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="820" y="190" font-size="16" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">main( )</text>
+<rect x="735" y="225" width="170" height="46" rx="10" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="820.0" y="254.0" font-size="15" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">base b;</text>
+<rect x="735" y="290" width="170" height="46" rx="10" fill="#d0bfff" stroke="#1e1e1e" stroke-width="2" filter="url(#rough)"/><text xml:space="preserve" x="820.0" y="319.0" font-size="15" text-anchor="middle" fill="#1e1e1e" font-family="Consolas, 'Courier New', monospace">derived d;</text>
+<path d="M110,123 L182,123" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="130" y="115" font-size="20" text-anchor="middle" fill="#c92a2a">✗</text>
+<path d="M110,185 L182,185" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="130" y="177" font-size="20" text-anchor="middle" fill="#2f9e44">✓</text>
+<path d="M110,247 L182,247" fill="none" stroke="#2f9e44" stroke-width="2" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="130" y="239" font-size="20" text-anchor="middle" fill="#2f9e44">✓</text>
+<path d="M110,123 L110,440 L182,440" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<text xml:space="preserve" x="60" y="445" font-size="13" text-anchor="middle" fill="#2f9e44">der's own</text>
+<text xml:space="preserve" x="60" y="462" font-size="13" text-anchor="middle" fill="#2f9e44">functions</text>
+<path d="M650,123 L362,123" fill="none" stroke="#c92a2a" stroke-width="2" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="450" y="115" font-size="20" text-anchor="middle" fill="#c92a2a">✗</text>
+<text xml:space="preserve" x="560" y="115" font-size="20" text-anchor="middle" fill="#c92a2a">✗</text>
+<path d="M650,185 L362,185" fill="none" stroke="#c92a2a" stroke-width="2" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="450" y="177" font-size="20" text-anchor="middle" fill="#c92a2a">✗</text>
+<text xml:space="preserve" x="560" y="177" font-size="20" text-anchor="middle" fill="#c92a2a">✗</text>
+<path d="M650,247 L362,247" fill="none" stroke="#c92a2a" stroke-width="2" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="450" y="239" font-size="20" text-anchor="middle" fill="#2f9e44">✓</text>
+<text xml:space="preserve" x="560" y="239" font-size="20" text-anchor="middle" fill="#2f9e44">✓</text>
+<path d="M650,378 L362,378" fill="none" stroke="#c92a2a" stroke-width="2" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="450" y="370" font-size="20" text-anchor="middle" fill="#c92a2a">✗</text>
+<text xml:space="preserve" x="560" y="370" font-size="20" text-anchor="middle" fill="#c92a2a">✗</text>
+<path d="M650,440 L362,440" fill="none" stroke="#c92a2a" stroke-width="2" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="450" y="432" font-size="20" text-anchor="middle" fill="#c92a2a">✗</text>
+<text xml:space="preserve" x="560" y="432" font-size="20" text-anchor="middle" fill="#c92a2a">✗</text>
+<path d="M650,502 L362,502" fill="none" stroke="#c92a2a" stroke-width="2" marker-end="url(#arr)" filter="url(#rough)"/>
+<text xml:space="preserve" x="450" y="494" font-size="20" text-anchor="middle" fill="#c92a2a">✗</text>
+<text xml:space="preserve" x="560" y="494" font-size="20" text-anchor="middle" fill="#2f9e44">✓</text>
+<path d="M650,123 L650,502 M650,248 L733,248 M650,313 L733,313" fill="none" stroke="#c92a2a" stroke-width="2"/>
+<text xml:space="preserve" x="450" y="80" font-size="14" text-anchor="middle" fill="#c92a2a">via b</text>
+<text xml:space="preserve" x="560" y="80" font-size="14" text-anchor="middle" fill="#1971c2">via d</text>
+<text xml:space="preserve" x="480" y="585" font-size="14" text-anchor="middle" fill="#495057">b → only base public ·  d → public of base AND der ·  der's functions → protected + public of base</text></svg>
